@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_Lab07\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2774A604-3862-4F16-973A-B9C6A2FB3F9A}|SE_Lab07.vcxproj|C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_Lab07\\Call.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2774A604-3862-4F16-973A-B9C6A2FB3F9A}|SE_Lab07.vcxproj|solutionrelative:Call.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2774A604-3862-4F16-973A-B9C6A2FB3F9A}|SE_Lab07.vcxproj|C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_Lab07\\SE_Lab07.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2774A604-3862-4F16-973A-B9C6A2FB3F9A}|SE_Lab07.vcxproj|solutionrelative:SE_Lab07.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2774A604-3862-4F16-973A-B9C6A2FB3F9A}|SE_Lab07.vcxproj|C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_Lab07\\Call.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2774A604-3862-4F16-973A-B9C6A2FB3F9A}|SE_Lab07.vcxproj|solutionrelative:Call.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Call.cpp",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_Lab07\\Call.cpp",
+              "RelativeDocumentMoniker": "Call.cpp",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_Lab07\\Call.cpp",
+              "RelativeToolTip": "Call.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-13T10:15:26.768Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Call.h",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_Lab07\\Call.h",
+              "RelativeDocumentMoniker": "Call.h",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_Lab07\\Call.h",
+              "RelativeToolTip": "Call.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-04-13T10:15:10.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SE_Lab07.cpp",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_Lab07\\SE_Lab07.cpp",
+              "RelativeDocumentMoniker": "SE_Lab07.cpp",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_Lab07\\SE_Lab07.cpp",
+              "RelativeToolTip": "SE_Lab07.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-13T10:14:28.148Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
