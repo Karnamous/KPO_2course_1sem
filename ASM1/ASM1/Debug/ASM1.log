@@ -1,0 +1,24 @@
+﻿Сборка начата 10.11.2025 17:36:26.
+Уровень детализации журнала: Normal.     1>Проект "C:\Users\vkorz\Desktop\кпо\лабы сделанные\ASM1\ASM1.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "ASM1\Debug\ASM1.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "ASM1\Debug\ASM1.tlog\unsuccessfulbuild".
+       _MASM:
+         Assembling 1.asm...
+         cmd.exe /C "C:\Users\vkorz\AppData\Local\Temp\tmpcb356e3ae7b446c99dca698638406a46.cmd"
+         ml.exe /c /nologo /Zi /Fo"ASM1\Debug\1.obj" /Fl"ASM1\Debug\\" /W3 /errorReport:prompt  /Ta1.asm
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\bin\HostX86\x86\link.exe /ERRORREPORT:PROMPT /OUT:"C:\Users\vkorz\Desktop\кпо\лабы сделанные\ASM1\Debug\ASM1.exe" /INCREMENTAL /ILK:"ASM1\Debug\ASM1.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:\Users\vkorz\Desktop\кпо\лабы сделанные\ASM1\Debug\ASM1.pdb" /SUBSYSTEM:WINDOWS /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:\Users\vkorz\Desktop\кпо\лабы сделанные\ASM1\Debug\ASM1.lib" /MACHINE:X86 ASM1\Debug\1.obj
+         ASM1.vcxproj -> C:\Users\vkorz\Desktop\кпо\лабы сделанные\ASM1\Debug\ASM1.exe
+       FinalizeBuildStatus:
+         Файл "ASM1\Debug\ASM1.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "ASM1\Debug\ASM1.tlog\ASM1.lastbuildstate".
+     1>Сборка проекта "C:\Users\vkorz\Desktop\кпо\лабы сделанные\ASM1\ASM1.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:05.69

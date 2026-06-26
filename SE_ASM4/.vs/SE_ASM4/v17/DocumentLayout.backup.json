@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_ASM4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\ASM3\\asm3.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09A306BF-102D-472C-B636-C211AFCD2008}|Deserializer\\Deserializer.vcxproj|C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_ASM4\\Deserializer\\deserialized_data.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{09A306BF-102D-472C-B636-C211AFCD2008}|Deserializer\\Deserializer.vcxproj|solutionrelative:Deserializer\\deserialized_data.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09A306BF-102D-472C-B636-C211AFCD2008}|Deserializer\\Deserializer.vcxproj|C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_ASM4\\Deserializer\\Deserializer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{09A306BF-102D-472C-B636-C211AFCD2008}|Deserializer\\Deserializer.vcxproj|solutionrelative:Deserializer\\Deserializer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39CE4449-711A-44F6-B4D3-02737179B0C6}|SE_ASM4\\SE_ASM4.vcxproj|C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_ASM4\\SE_ASM4\\Asm4.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{39CE4449-711A-44F6-B4D3-02737179B0C6}|SE_ASM4\\SE_ASM4.vcxproj|solutionrelative:SE_ASM4\\Asm4.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB796C1B-3A78-43F2-85EB-FA1BD08DBEBD}|Serializer\\Serializer.vcxproj|C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_ASM4\\Serializer\\serialized_data.bin||{25834150-CD7E-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{BB796C1B-3A78-43F2-85EB-FA1BD08DBEBD}|Serializer\\Serializer.vcxproj|solutionrelative:Serializer\\serialized_data.bin||{25834150-CD7E-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB796C1B-3A78-43F2-85EB-FA1BD08DBEBD}|Serializer\\Serializer.vcxproj|C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_ASM4\\Serializer\\Serializer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BB796C1B-3A78-43F2-85EB-FA1BD08DBEBD}|Serializer\\Serializer.vcxproj|solutionrelative:Serializer\\Serializer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "asm3.asm",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\ASM3\\asm3.asm",
+              "RelativeDocumentMoniker": "..\\ASM3\\asm3.asm",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\ASM3\\asm3.asm",
+              "RelativeToolTip": "..\\ASM3\\asm3.asm",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-24T13:58:46.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "serialized_data.bin",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_ASM4\\Serializer\\serialized_data.bin",
+              "RelativeDocumentMoniker": "Serializer\\serialized_data.bin",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_ASM4\\Serializer\\serialized_data.bin",
+              "RelativeToolTip": "Serializer\\serialized_data.bin",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-24T13:43:19.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Serializer.cpp",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_ASM4\\Serializer\\Serializer.cpp",
+              "RelativeDocumentMoniker": "Serializer\\Serializer.cpp",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_ASM4\\Serializer\\Serializer.cpp",
+              "RelativeToolTip": "Serializer\\Serializer.cpp",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAB8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-24T10:04:47.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Deserializer.cpp",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_ASM4\\Deserializer\\Deserializer.cpp",
+              "RelativeDocumentMoniker": "Deserializer\\Deserializer.cpp",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_ASM4\\Deserializer\\Deserializer.cpp",
+              "RelativeToolTip": "Deserializer\\Deserializer.cpp",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-22T08:56:56.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Asm4.asm",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_ASM4\\SE_ASM4\\Asm4.asm",
+              "RelativeDocumentMoniker": "SE_ASM4\\Asm4.asm",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_ASM4\\SE_ASM4\\Asm4.asm",
+              "RelativeToolTip": "SE_ASM4\\Asm4.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-22T08:57:00.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "deserialized_data.asm",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_ASM4\\Deserializer\\deserialized_data.asm",
+              "RelativeDocumentMoniker": "Deserializer\\deserialized_data.asm",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_ASM4\\Deserializer\\deserialized_data.asm",
+              "RelativeToolTip": "Deserializer\\deserialized_data.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-22T09:12:45.359Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

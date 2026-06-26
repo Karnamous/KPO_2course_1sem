@@ -1,0 +1,24 @@
+﻿Сборка начата 10.11.2025 17:38:07.
+Уровень детализации журнала: Normal.     1>Проект "C:\Users\vkorz\Desktop\кпо\лабы сделанные\asm.2\asm.2.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "asm.2\Debug\asm.2.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "asm.2\Debug\asm.2.tlog\unsuccessfulbuild".
+       _MASM:
+         Assembling asm2.asm...
+         cmd.exe /C "C:\Users\vkorz\AppData\Local\Temp\tmp786d50653b8d4c7c9abf0d001069b70d.cmd"
+         ml.exe /c /nologo /Zi /Fo"asm.2\Debug\asm2.obj" /Fl"asm.2\Debug\\" /W3 /errorReport:prompt  /Taasm2.asm
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\bin\HostX86\x86\link.exe /ERRORREPORT:PROMPT /OUT:"C:\Users\vkorz\Desktop\кпо\лабы сделанные\asm.2\Debug\asm.2.exe" /INCREMENTAL /ILK:"asm.2\Debug\asm.2.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:\Users\vkorz\Desktop\кпо\лабы сделанные\asm.2\Debug\asm.2.pdb" /SUBSYSTEM:WINDOWS /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:\Users\vkorz\Desktop\кпо\лабы сделанные\asm.2\Debug\asm.2.lib" /MACHINE:X86 asm.2\Debug\asm2.obj
+         asm.2.vcxproj -> C:\Users\vkorz\Desktop\кпо\лабы сделанные\asm.2\Debug\asm.2.exe
+       FinalizeBuildStatus:
+         Файл "asm.2\Debug\asm.2.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "asm.2\Debug\asm.2.tlog\asm.2.lastbuildstate".
+     1>Сборка проекта "C:\Users\vkorz\Desktop\кпо\лабы сделанные\asm.2\asm.2.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:04.29

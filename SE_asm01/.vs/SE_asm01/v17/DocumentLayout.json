@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_asm01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77C39DFA-5219-473E-AFE6-4B7123238958}|SE_asm01e\\SE_asm01e.vcxproj|C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_asm01\\SE_asm01e\\SE_asm01e.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{77C39DFA-5219-473E-AFE6-4B7123238958}|SE_asm01e\\SE_asm01e.vcxproj|solutionrelative:SE_asm01e\\SE_asm01e.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66E8D6F-9BDC-460F-B77B-58FCB9C6A547}|SE_asm01c\\SE_asm01c.vcxproj|C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_asm01\\SE_asm01c\\SE_asm01c.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C66E8D6F-9BDC-460F-B77B-58FCB9C6A547}|SE_asm01c\\SE_asm01c.vcxproj|solutionrelative:SE_asm01c\\SE_asm01c.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95FEB7B6-A317-4028-A637-4B211683440B}|SE_asm01b\\SE_asm01b.vcxproj|C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_asm01\\SE_asm01b\\SE_asm01b.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{95FEB7B6-A317-4028-A637-4B211683440B}|SE_asm01b\\SE_asm01b.vcxproj|solutionrelative:SE_asm01b\\SE_asm01b.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C06D9691-906F-483A-9B87-C66C58446B43}|SE_asm01d\\SE_asm01d.vcxproj|C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_asm01\\SE_asm01d\\SE_asm01d.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C06D9691-906F-483A-9B87-C66C58446B43}|SE_asm01d\\SE_asm01d.vcxproj|solutionrelative:SE_asm01d\\SE_asm01d.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5865C91D-2F87-4A03-A031-2BCF57F89357}|SE_asm01a\\SE_asm01a.vcxproj|C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_asm01\\SE_asm01a\\SE_asm01a.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5865C91D-2F87-4A03-A031-2BCF57F89357}|SE_asm01a\\SE_asm01a.vcxproj|solutionrelative:SE_asm01a\\SE_asm01a.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6747668A-8295-440A-A5B4-CDFC6BC6080A}|SE_asm01\\SE_asm01.vcxproj|C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_asm01\\SE_asm01\\asm01.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6747668A-8295-440A-A5B4-CDFC6BC6080A}|SE_asm01\\SE_asm01.vcxproj|solutionrelative:SE_asm01\\asm01.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "asm01.asm",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_asm01\\SE_asm01\\asm01.asm",
+              "RelativeDocumentMoniker": "SE_asm01\\asm01.asm",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_asm01\\SE_asm01\\asm01.asm",
+              "RelativeToolTip": "SE_asm01\\asm01.asm",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-24T09:54:24.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SE_asm01a.asm",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_asm01\\SE_asm01a\\SE_asm01a.asm",
+              "RelativeDocumentMoniker": "SE_asm01a\\SE_asm01a.asm",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_asm01\\SE_asm01a\\SE_asm01a.asm",
+              "RelativeToolTip": "SE_asm01a\\SE_asm01a.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-23T12:31:23.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SE_asm01b.asm",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_asm01\\SE_asm01b\\SE_asm01b.asm",
+              "RelativeDocumentMoniker": "SE_asm01b\\SE_asm01b.asm",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_asm01\\SE_asm01b\\SE_asm01b.asm",
+              "RelativeToolTip": "SE_asm01b\\SE_asm01b.asm",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-23T12:31:23.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SE_asm01c.cpp",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_asm01\\SE_asm01c\\SE_asm01c.cpp",
+              "RelativeDocumentMoniker": "SE_asm01c\\SE_asm01c.cpp",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_asm01\\SE_asm01c\\SE_asm01c.cpp",
+              "RelativeToolTip": "SE_asm01c\\SE_asm01c.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-23T12:31:23.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SE_asm01d.cpp",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_asm01\\SE_asm01d\\SE_asm01d.cpp",
+              "RelativeDocumentMoniker": "SE_asm01d\\SE_asm01d.cpp",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_asm01\\SE_asm01d\\SE_asm01d.cpp",
+              "RelativeToolTip": "SE_asm01d\\SE_asm01d.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-23T12:31:23.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SE_asm01e.asm",
+              "DocumentMoniker": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_asm01\\SE_asm01e\\SE_asm01e.asm",
+              "RelativeDocumentMoniker": "SE_asm01e\\SE_asm01e.asm",
+              "ToolTip": "C:\\Users\\vkorz\\Desktop\\\u043A\u043F\u043E\\\u043B\u0430\u0431\u044B \u0441\u0434\u0435\u043B\u0430\u043D\u043D\u044B\u0435\\SE_asm01\\SE_asm01e\\SE_asm01e.asm",
+              "RelativeToolTip": "SE_asm01e\\SE_asm01e.asm",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-24T10:45:10.474Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

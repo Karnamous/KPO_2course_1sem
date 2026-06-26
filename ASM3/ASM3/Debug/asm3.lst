@@ -1,0 +1,123 @@
+Microsoft (R) Macro Assembler Version 14.41.34120.0	    11/17/25 17:30:14
+asm3.asm						     Page 1 - 1
+
+
+				.586
+				.MODEL flat, stdcall
+				includelib kernel32.lib
+				ExitProcess PROTO :DWORD
+
+				.STACK 4096
+
+ 00000000			.DATA
+
+ 00000000 10 20 30 40		myBytes   BYTE 10h, 20h, 30h, 40h
+ 00000004 008A 003B 0044	myWords   WORD 8Ah, 3Bh, 44h, 5Fh, 99h
+	   005F 0099
+ 0000000E 00000001		myDoubles DWORD 1, 2, 3, 4, 5, 6
+	   00000002
+	   00000003
+	   00000004
+	   00000005
+	   00000006
+ 00000026 0000000E R		myPointer DWORD myDoubles
+
+ 0000002A 00000005		myArray   DWORD  5, 7, -3, 2, 4, 0   
+	   00000007
+	   FFFFFFFD
+	   00000002
+	   00000004
+	   00000000
+
+ 00000042 0000			resAX WORD ?
+ 00000044 0000			resBX WORD ?
+ 00000046 00000000		sumRes DWORD ?     
+ 0000004A 00000000		zeroFlag DWORD ?   
+
+ 00000000			.CODE
+ 00000000			main PROC
+
+ 00000000  BE 00000004 R	    mov ESI, OFFSET myWords   
+ 00000005  66| 8B 06		    mov AX, [ESI + 0]        
+ 00000008  66| 8B 5E 02		    mov BX, [ESI + 2]      
+
+ 0000000C  66| A3		    mov resAX, AX
+	   00000042 R
+ 00000012  66| 89 1D		    mov resBX, BX
+	   00000044 R
+
+
+ 00000019  33 C0		    xor eax, eax                
+ 0000001B  BB 00000001		    mov ebx, 1                 
+ 00000020  B9 00000006		    mov ecx, LENGTHOF myArray   
+ 00000025  BE 0000002A R	    mov esi, OFFSET myArray     
+
+ 0000002A			sum_loop:
+ 0000002A  8B 16		    mov edx, [esi]             
+ 0000002C  03 C2		    add eax, edx              
+ 0000002E  83 FA 00		    cmp edx, 0                 
+ 00000031  75 05		    jne not_zero
+ 00000033  BB 00000000		    mov ebx, 0                 
+ 00000038			not_zero:
+ 00000038  83 C6 04		    add esi, TYPE myArray      
+ 0000003B  E2 ED		    loop sum_loop
+
+
+ 0000003D  A3 00000046 R	    mov sumRes, eax
+ 00000042  89 1D 0000004A R	    mov zeroFlag, ebx
+
+ 00000048  6A 00		    push 0
+ 0000004A  E8 00000000 E	    call ExitProcess
+ 0000004F			main ENDP
+				END main
+Microsoft (R) Macro Assembler Version 14.41.34120.0	    11/17/25 17:30:14
+asm3.asm						     Symbols 2 - 1
+
+
+
+
+Segments and Groups:
+
+                N a m e                 Size     Length   Align   Combine Class
+
+FLAT . . . . . . . . . . . . . .	GROUP
+STACK  . . . . . . . . . . . . .	32 Bit	 00001000 Para	  Stack	  'STACK'	 
+_DATA  . . . . . . . . . . . . .	32 Bit	 0000004E Para	  Public  'DATA'	
+_TEXT  . . . . . . . . . . . . .	32 Bit	 0000004F Para	  Public  'CODE'	
+
+
+Procedures, parameters, and locals:
+
+                N a m e                 Type     Value    Attr
+
+ExitProcess  . . . . . . . . . .	P Near	 00000000 FLAT	Length= 00000000 External STDCALL
+main . . . . . . . . . . . . . .	P Near	 00000000 _TEXT	Length= 0000004F Public STDCALL
+  sum_loop . . . . . . . . . . .	L Near	 0000002A _TEXT	
+  not_zero . . . . . . . . . . .	L Near	 00000038 _TEXT	
+
+
+Symbols:
+
+                N a m e                 Type     Value    Attr
+
+@CodeSize  . . . . . . . . . . .	Number	 00000000h   
+@DataSize  . . . . . . . . . . .	Number	 00000000h   
+@Interface . . . . . . . . . . .	Number	 00000003h   
+@Model . . . . . . . . . . . . .	Number	 00000007h   
+@code  . . . . . . . . . . . . .	Text   	 _TEXT
+@data  . . . . . . . . . . . . .	Text   	 FLAT
+@fardata?  . . . . . . . . . . .	Text   	 FLAT
+@fardata . . . . . . . . . . . .	Text   	 FLAT
+@stack . . . . . . . . . . . . .	Text   	 FLAT
+myArray  . . . . . . . . . . . .	DWord	 0000002A _DATA	
+myBytes  . . . . . . . . . . . .	Byte	 00000000 _DATA	
+myDoubles  . . . . . . . . . . .	DWord	 0000000E _DATA	
+myPointer  . . . . . . . . . . .	DWord	 00000026 _DATA	
+myWords  . . . . . . . . . . . .	Word	 00000004 _DATA	
+resAX  . . . . . . . . . . . . .	Word	 00000042 _DATA	
+resBX  . . . . . . . . . . . . .	Word	 00000044 _DATA	
+sumRes . . . . . . . . . . . . .	DWord	 00000046 _DATA	
+zeroFlag . . . . . . . . . . . .	DWord	 0000004A _DATA	
+
+	   0 Warnings
+	   0 Errors

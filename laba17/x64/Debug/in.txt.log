@@ -1,0 +1,73 @@
+---Протокол---02.11.2025 01:21:48 ---
+in.txt
+in.txt.out
+in.txt.log
+Количество символов: 588
+Пропущено: 0
+Количество строк: 35
+Количество удаленных пробелов: 34
+
+
+Таблица лексем:
+01 tfi(ti,ti)
+02 {
+03 dti;
+04 i=iv(ivi);
+05 ri;
+06 };
+07 tfi(ti,ti)
+08 {
+09 dti;
+10 dtfi(ti,ti,
+11 ti);
+12 i=i(i,l,l)vi;
+13 ri;
+14 };
+15 m
+16 {
+17 dti;
+18 dti;
+19 dti;
+20 dti;
+21 dti;
+22 dti;
+23 dtfi(ti);
+24 i=l;
+25 i=l;
+26 i=l;
+27 i=l;
+28 i=i(i,i);
+29 i=i(i,i);
+30 pl;
+31 pi;
+32 pi;
+33 pi(i);
+34 rl;
+35 };
+
+Таблица идентификаторов:
+fi, INT, F, 2, 0
+x, INT, P, 5, 0
+y, INT, P, 8, 0
+z, INT, V, 13, 0
+fs, STR, F, 32, 
+a, STR, P, 35, 
+b, STR, P, 38, 
+c, STR, V, 43, 
+substr, STR, F, 48, 
+p, INT, P, 54, 0
+n, INT, P, 57, 0
+N_LIT_11, INT, P, 66, 1
+N_LIT_12, INT, P, 68, 3
+x, INT, V, 82, 0
+y, INT, V, 86, 0
+z, INT, V, 90, 0
+sa, STR, V, 94, 
+sb, STR, V, 98, 
+sc, STR, V, 102, 
+strlen, INT, F, 107, 0
+p, STR, P, 110, 
+N_LIT_21, INT, P, 119, 5
+S_LIT_22, STR, P, 123, 1234567890
+S_LIT_23, STR, P, 148, контрольный пример
+N_LIT_24, INT, P, 163, 0

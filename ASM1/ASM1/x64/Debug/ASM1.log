@@ -1,0 +1,48 @@
+﻿Сборка начата 08.11.2025 12:00:01.
+Уровень детализации журнала: Normal.     1>Проект "C:\Users\vkorz\Desktop\кпо\лабы сделанные\ASM1\ASM1.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+         Создание каталога "C:\Users\vkorz\Desktop\кпо\лабы сделанные\ASM1\x64\Debug\".
+         Создание каталога "ASM1\x64\Debug\ASM1.tlog\".
+       InitializeBuildStatus:
+         Создание "ASM1\x64\Debug\ASM1.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "ASM1\x64\Debug\ASM1.tlog\unsuccessfulbuild".
+       _MASM:
+         Assembling 1.asm...
+         cmd.exe /C "C:\Users\vkorz\AppData\Local\Temp\tmp8b540a172fb044c8a96f3e99cb1e648c.cmd"
+         ml64.exe /c /nologo /Zi /Fo"ASM1\x64\Debug\1.obj" /Fl"ASM1\x64\Debug\\" /W3 /errorReport:prompt  /Ta1.asm
+     1>1.asm(1): error A2008: syntax error : .
+     1>1.asm(2): error A2008: syntax error : .
+     1>1.asm(8): error A2008: syntax error : .
+     1>1.asm(24): error A2070: invalid instruction operands
+     1>1.asm(25): error A2070: invalid instruction operands
+     1>1.asm(26): error A2070: invalid instruction operands
+     1>1.asm(31): error A2070: invalid instruction operands
+     1>1.asm(32): error A2070: invalid instruction operands
+     1>1.asm(33): error A2070: invalid instruction operands
+     1>1.asm(40): error A2008: syntax error : main
+     1>1.asm(40): error A2088: END directive required at end of file
+     1>C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets(70,5): error MSB3721: выход из команды "ml64.exe /c /nologo /Zi /Fo"ASM1\x64\Debug\1.obj" /Fl"ASM1\x64\Debug\\" /W3 /errorReport:prompt  /Ta1.asm" с кодом "1".
+     1>Сборка проекта "C:\Users\vkorz\Desktop\кпо\лабы сделанные\ASM1\ASM1.vcxproj" завершена (целевые объекты Build) с ошибкой.
+
+Ошибка сборки.
+
+       "C:\Users\vkorz\Desktop\кпо\лабы сделанные\ASM1\ASM1.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект _MASM) -> 
+         1.asm(1): error A2008: syntax error : .
+         1.asm(2): error A2008: syntax error : .
+         1.asm(8): error A2008: syntax error : .
+         1.asm(24): error A2070: invalid instruction operands
+         1.asm(25): error A2070: invalid instruction operands
+         1.asm(26): error A2070: invalid instruction operands
+         1.asm(31): error A2070: invalid instruction operands
+         1.asm(32): error A2070: invalid instruction operands
+         1.asm(33): error A2070: invalid instruction operands
+         1.asm(40): error A2008: syntax error : main
+         1.asm(40): error A2088: END directive required at end of file
+         C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets(70,5): error MSB3721: выход из команды "ml64.exe /c /nologo /Zi /Fo"ASM1\x64\Debug\1.obj" /Fl"ASM1\x64\Debug\\" /W3 /errorReport:prompt  /Ta1.asm" с кодом "1".
+
+    Предупреждений: 0
+    Ошибок: 12
+
+Прошло времени 00:00:01.35

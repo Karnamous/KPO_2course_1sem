@@ -1,0 +1,41 @@
+﻿Сборка начата 10.11.2025 19:49:33.
+Уровень детализации журнала: Normal.     1>Проект "C:\Users\vkorz\Desktop\кпо\лабы сделанные\ASM3\ASM3.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Обращение к "ASM3\x64\Debug\ASM3.tlog\unsuccessfulbuild".
+       _MASM:
+         Assembling asm3.asm...
+         cmd.exe /C "C:\Users\vkorz\AppData\Local\Temp\tmp78ae9058d70647dfa682911d0bf6f33e.cmd"
+         ml64.exe /c /nologo /Zi /Fo"ASM3\x64\Debug\asm3.obj" /Fl"ASM3\x64\Debug\\" /W3 /errorReport:prompt  /Taasm3.asm
+     1>asm3.asm(1): error A2044: invalid character in file
+     1>asm3.asm(2): error A2008: syntax error : .
+     1>asm3.asm(8): error A2008: syntax error : .
+     1>asm3.asm(55): error A2008: syntax error : MessageBoxA
+     1>asm3.asm(56): error A2008: syntax error : INVOKE
+     1>asm3.asm(59): error A2008: syntax error : MessageBoxA
+     1>asm3.asm(60): error A2008: syntax error : INVOKE
+     1>asm3.asm(63): error A2008: syntax error : main
+     1>asm3.asm(63): error A2088: END directive required at end of file
+     1>C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets(70,5): error MSB3721: выход из команды "ml64.exe /c /nologo /Zi /Fo"ASM3\x64\Debug\asm3.obj" /Fl"ASM3\x64\Debug\\" /W3 /errorReport:prompt  /Taasm3.asm" с кодом "1".
+     1>Сборка проекта "C:\Users\vkorz\Desktop\кпо\лабы сделанные\ASM3\ASM3.vcxproj" завершена (целевые объекты Build) с ошибкой.
+
+Ошибка сборки.
+
+       "C:\Users\vkorz\Desktop\кпо\лабы сделанные\ASM3\ASM3.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект _MASM) -> 
+         asm3.asm(1): error A2044: invalid character in file
+         asm3.asm(2): error A2008: syntax error : .
+         asm3.asm(8): error A2008: syntax error : .
+         asm3.asm(55): error A2008: syntax error : MessageBoxA
+         asm3.asm(56): error A2008: syntax error : INVOKE
+         asm3.asm(59): error A2008: syntax error : MessageBoxA
+         asm3.asm(60): error A2008: syntax error : INVOKE
+         asm3.asm(63): error A2008: syntax error : main
+         asm3.asm(63): error A2088: END directive required at end of file
+         C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets(70,5): error MSB3721: выход из команды "ml64.exe /c /nologo /Zi /Fo"ASM3\x64\Debug\asm3.obj" /Fl"ASM3\x64\Debug\\" /W3 /errorReport:prompt  /Taasm3.asm" с кодом "1".
+
+    Предупреждений: 0
+    Ошибок: 10
+
+Прошло времени 00:00:00.72
