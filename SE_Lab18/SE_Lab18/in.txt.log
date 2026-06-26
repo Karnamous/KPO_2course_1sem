@@ -1,0 +1,55 @@
+
+
+Таблица Лексем:
+01 tfi(ti,ti)
+02 {
+03 dti;
+04 i=iv(ivi);
+05 ri;
+06 };
+07 tfi(ti,ti)
+08 {
+09 dti;
+10 dtfi(ti,ti,
+11 ti);
+12 i=i(i,l,l)vi;
+13 ri;
+14 };
+15 m
+16 {
+17 dti;
+18 dti;
+19 dti;
+20 dti;
+21 dti;
+22 dti;
+23 dtfi(ti);
+24 i=l;
+25 i=l;
+26 i=l;
+27 i=l;
+28 i=i(i,i);
+29 i=i(i,i);
+30 pl;
+31 pi;
+32 pi;
+33 pi(i);
+34 rl;
+35 };
+
+Таблица Идентификаторов:
+fi, INT, V, 3, 0
+x, INT, P, 6, 1
+y, INT, P, 9, 5
+z, INT, V, 14, 0
+fs, INT, V, 33, 0
+a, INT, P, 36, 0
+b, INT, P, 39, 0
+c, INT, V, 44, 0
+substr, INT, V, 49, 0
+p, INT, P, 55, 0
+n, INT, P, 58, 0
+sa, INT, V, 95, 842082060
+sb, INT, V, 99, 842082060
+sc, INT, V, 103, 0
+strlen, INT, V, 108, 0
